@@ -1,6 +1,6 @@
 # Playgama catalog sync
 
-- Synced: 2026-11-28T11:47:39.557Z
+- Synced: 2026-11-29T11:57:50.462Z
 - Source: https://playgama.com/api/v1/partner/export/catalogue/games
 - Publisher: Playgama only
 - Reported by Playgama: 3085
