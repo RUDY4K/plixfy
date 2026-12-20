@@ -1,11 +1,11 @@
 # Playgama catalog sync
 
-- Synced: 2026-12-19T09:14:54.638Z
+- Synced: 2026-12-20T09:24:29.271Z
 - Source: https://playgama.com/api/v1/partner/export/catalogue/games
 - Publisher: Playgama only
 - Reported by Playgama: 3201
 - Imported: 3199
-- Games with preview video: 1798
+- Games with preview video: 1799
 - Games with multiple images: 3199
 - Content-policy exclusions: 2
 - Invalid entries skipped: 0
