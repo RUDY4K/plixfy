@@ -1,12 +1,12 @@
 # Playgama catalog sync
 
-- Synced: 2026-12-27T10:18:36.996Z
+- Synced: 2026-12-28T11:32:35.091Z
 - Source: https://playgama.com/api/v1/partner/export/catalogue/games
 - Publisher: Playgama only
-- Reported by Playgama: 3231
-- Imported: 3229
-- Games with preview video: 1827
-- Games with multiple images: 3229
+- Reported by Playgama: 3232
+- Imported: 3230
+- Games with preview video: 1828
+- Games with multiple images: 3230
 - Content-policy exclusions: 2
 - Invalid entries skipped: 0
 - Duplicate slugs skipped: 0
@@ -16,7 +16,7 @@
 - racing: 285
 - action: 496
 - puzzle: 904
-- io: 176
+- io: 177
 - girls: 182
 - casual: 796
 - sports: 86
@@ -24,7 +24,7 @@
 
 ## Device support
 
-- mobile-and-desktop: 3113
+- mobile-and-desktop: 3114
 - mobile-only: 7
 - desktop-only: 109
 - unknown: 0
